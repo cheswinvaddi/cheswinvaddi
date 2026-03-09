@@ -1,16 +1,42 @@
-## Hi 👋 I'm Cheswin
+Hi 👋 I'm Cheswin Vaddi
 
-<!--
-**cheswinvaddi/cheswinvaddi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring Full Stack Developer
+🤖 Interested in Machine Learning and AI
+🚀 I enjoy coding every day and building real-world projects.
 
-Here are some ideas to get you started:
+👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Passionate about coding and software development
+
+Interested in Full Stack Development and Machine Learning
+
+I like building practical projects that solve real problems
+
+Always learning new technologies and improving my coding skills
+
+🛠 Tech Stack
+
+Languages: JavaScript, Python, C
+
+Frontend: React.js, HTML, CSS
+
+Backend: Node.js, Express, FastAPI
+
+Database: MongoDB, PostgreSQL
+
+Tools: Git, Docker
+
+🚀 Projects
+🎬 CineAI – Movie Recommendation System
+
+AI-based movie recommendation system with trending movies, similar movies, and personalized suggestions.
+
+🛡 Cybercrime Reporting Portal
+
+A web platform where users can report cybercrime cases and track their complaints.
+
+🍽 Bheema’s Kitchen
+
+A MERN stack catering platform for browsing menus and placing catering orders.
+
+⭐ I enjoy learning new technologies and building useful applications through coding.
